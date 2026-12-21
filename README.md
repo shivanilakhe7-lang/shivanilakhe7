@@ -25,7 +25,7 @@ hello , this is my profile
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="www.linkedin.com/in/shivani-lakhe-92b8b134a">
+<a href="www.linkedin.com/in/https://github.com/shivanilakhe7-lang/shivanilakhe7">
 
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -47,26 +47,20 @@ hello , this is my profile
 ## 🚀 My Projects
 
 | Project | Description | Technology |
-|---|---|---|
-|  |  | JavaScript |
-| Amazon Homepage Clone | E-commerce homepage clone | HTML, CSS |
-| BMI Calculator | Calculate body mass index | CSS |
-| Tic Tac Toe | Interactive game | JavaScript |
-| Rock Paper Scissors | Fun interactive game | JavaScript |
-
----
+|porfolio website|
+|calculator| JavaScript |
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=shivanilakhe7
+<img src="https://github-readme-stats.vercel.app/api?username=https://github.com/shivanilakhe7-lang/shivanilakhe7
 &show_icons=true&theme=radical" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanilakhe7
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=https://github.com/shivanilakhe7-lang/shivanilakhe7
 &layout=compact&theme=radical" height="160"/>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=shivanilakhe7
+<img src="https://streak-stats.demolab.com?user=https://github.com/shivanilakhe7-lang/shivanilakhe7
 &theme=radical"/>
 </p>
 
