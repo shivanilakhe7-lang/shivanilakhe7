@@ -53,34 +53,25 @@ hello , this is my profile
 ## 📊 GitHub Statistics
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=shivanilakhe7&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivanilakhe7&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=shivanilakhe7-lang&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivanilakhe7-lang&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=https://github.com/shivanilakhe7&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=shivanilakhe7-lang&theme=tokyonight&hide_border=true"/>
 </p>
 
-## 👀 Profile Visitors
+## 👀 Profile Views
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=https://github.com/shivanilakhe7&label=Profile%20Views&color=blue&style=flat" />
-</p>
-
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/shivanilakhe7
-/shivanilakhe7
-/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+  <img src="https://komarev.com/ghpvc/?username=shivanilakhe7-lang&label=Profile%20Views&color=blue&style=flat"/>
 </p>
 
 ---
