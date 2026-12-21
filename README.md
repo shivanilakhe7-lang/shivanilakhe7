@@ -25,7 +25,7 @@ hello , this is my profile
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="www.linkedin.com/in/https://github.com/shivanilakhe7-lang/shivanilakhe7">
+<a href="www.linkedin.com/in/https://github.com/shivanilakhe7-lang">
 
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -56,20 +56,20 @@ hello , this is my profile
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=shivanilakhe7&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivanilakhe7&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=https://github.com/shivanilakhe7-lang/shivanilakhe7/tree/main&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=https://github.com/shivanilakhe7&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 👀 Profile Visitors
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=https://github.com/shivanilakhe7-lang/shivanilakhe7/tree/mainE&label=Profile%20Views&color=blue&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=https://github.com/shivanilakhe7&label=Profile%20Views&color=blue&style=flat" />
 </p>
 
 
